@@ -175,10 +175,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.6 }}
-          className="mt-6 text-base text-muted max-w-lg leading-relaxed"
+          className="mt-6 text-base text-muted max-w-lg leading-relaxed overflow-hidden"
         >
-          3+ years crafting ML pipelines, real-time fraud systems, and production infrastructure
-          at <span className="font-medium text-foreground">Meesho</span> & <span className="font-medium text-foreground">PhonePe</span>.
+          3+ years crafting ML pipelines, real-time fraud systems, and production infrastructure at <span className="font-medium text-foreground">Meesho</span> & <span className="font-medium text-foreground">PhonePe</span>.
         </motion.p>
 
         {/* Social links */}
@@ -210,24 +209,6 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        {/* Scroll indicator */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.6, delay: 1 }}
-          className="absolute bottom-12 left-6"
-        >
-          <motion.div
-            animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 1.5, repeat: Infinity, ease: "easeInOut" }}
-            className="flex flex-col items-center gap-2"
-          >
-            <span className="text-xs uppercase tracking-widest text-muted rotate-90 origin-center translate-x-4">
-              Scroll
-            </span>
-            <div className="w-[1px] h-12 bg-foreground/20" />
-          </motion.div>
-        </motion.div>
       </motion.div>
 
       {/* Decorative corner element */}
